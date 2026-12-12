@@ -1,0 +1,116 @@
+{
+  "annotations": {
+    "list": [
+      {
+        "builtIn": 1,
+        "datasource": {
+          "type": "grafana",
+          "uid": "-- Grafana --"
+        },
+        "enable": true,
+        "hide": true,
+        "iconColor": "rgba(0, 211, 255, 1)",
+        "name": "Annotations & Alerts",
+        "type": "dashboard"
+      }
+    ]
+  },
+  "editable": true,
+  "fiscalYearStartMonth": 0,
+  "graphTooltip": 0,
+  "id": 1,
+  "links": [],
+  "liveNow": false,
+  "panels": [
+    {
+      "id": 1,
+      "type": "irembalkuv-anomaly-panel",
+      "title": "Makine Anomali Paneli (EWMA)",
+      "datasource": {
+        "type": "grafana-testdata-datasource",
+        "uid": "trlxrdZVk"
+      },
+      "gridPos": {
+        "h": 14,
+        "w": 12,
+        "x": 0,
+        "y": 0
+      },
+      "options": {
+        "method": "ewma",
+        "baselineSize": 15,
+        "sigma": 3,
+        "lambda": 0.2,
+        "consecutive": 2,
+        "primaryMetric": "temperature",
+        "showLimits": true,
+        "cardMinWidth": 200,
+        "developerName": "İrem Balkuv"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "grafana-testdata-datasource",
+            "uid": "trlxrdZVk"
+          },
+          "scenarioId": "csv_content",
+          "csvContent": "sample,machine,temperature,waiting,defects\n1,Makine 1,69.7,5.1,1\n2,Makine 1,69.6,4.3,1\n3,Makine 1,71.3,5.0,3\n4,Makine 1,70.3,5.0,2\n5,Makine 1,68.0,5.2,2\n6,Makine 1,70.6,4.0,0\n7,Makine 1,68.9,4.6,2\n8,Makine 1,69.9,5.1,1\n9,Makine 1,70.4,5.0,1\n10,Makine 1,72.1,5.1,3\n11,Makine 1,69.3,4.4,1\n12,Makine 1,69.9,5.1,2\n13,Makine 1,69.5,4.3,1\n14,Makine 1,71.5,4.4,2\n15,Makine 1,70.5,4.1,2\n16,Makine 1,71.6,3.8,1\n17,Makine 1,69.9,4.4,2\n18,Makine 1,73.9,4.1,2\n19,Makine 1,70.8,5.3,3\n20,Makine 1,70.4,4.9,0\n21,Makine 1,70.7,4.5,1\n22,Makine 1,68.5,4.3,1\n23,Makine 1,71.5,3.8,0\n24,Makine 1,70.3,5.5,2\n25,Makine 1,67.7,3.5,2\n26,Makine 1,69.1,4.2,2\n27,Makine 1,71.3,4.9,2\n28,Makine 1,70.5,5.6,2\n29,Makine 1,70.6,5.1,0\n30,Makine 1,71.5,5.3,2\n1,Makine 2,67.6,4.5,2\n2,Makine 2,67.8,4.7,3\n3,Makine 2,68.4,5.6,2\n4,Makine 2,69.8,5.0,2\n5,Makine 2,70.1,5.4,1\n6,Makine 2,69.5,5.3,2\n7,Makine 2,68.9,5.3,3\n8,Makine 2,69.5,4.1,1\n9,Makine 2,69.8,4.7,3\n10,Makine 2,68.8,5.4,0\n11,Makine 2,69.1,5.1,3\n12,Makine 2,71.0,5.0,2\n13,Makine 2,70.2,5.1,1\n14,Makine 2,70.3,5.1,2\n15,Makine 2,70.9,5.1,4\n16,Makine 2,70.4,4.6,1\n17,Makine 2,70.0,5.3,1\n18,Makine 2,70.5,5.7,0\n19,Makine 2,68.7,4.9,2\n20,Makine 2,70.3,4.6,2\n21,Makine 2,70.3,4.5,4\n22,Makine 2,70.4,4.5,1\n23,Makine 2,69.7,6.0,0\n24,Makine 2,69.4,7.0,2\n25,Makine 2,69.9,7.4,4\n26,Makine 2,71.8,6.5,4\n27,Makine 2,69.6,8.1,6\n28,Makine 2,66.8,8.8,4\n29,Makine 2,70.8,8.0,6\n30,Makine 2,71.4,9.1,7\n1,Makine 3,71.0,4.9,1\n2,Makine 3,71.8,5.3,1\n3,Makine 3,73.3,4.2,2\n4,Makine 3,69.7,4.9,2\n5,Makine 3,70.3,5.1,0\n6,Makine 3,68.2,5.1,1\n7,Makine 3,68.8,4.1,3\n8,Makine 3,70.9,5.5,1\n9,Makine 3,70.0,4.2,2\n10,Makine 3,71.9,4.4,3\n11,Makine 3,71.2,4.7,0\n12,Makine 3,71.7,4.8,1\n13,Makine 3,70.5,5.0,3\n14,Makine 3,68.8,5.4,3\n15,Makine 3,71.7,4.7,1\n16,Makine 3,71.2,4.9,2\n17,Makine 3,71.7,4.7,0\n18,Makine 3,69.5,3.9,2\n19,Makine 3,70.4,4.5,1\n20,Makine 3,74.2,4.8,3\n21,Makine 3,73.1,5.3,3\n22,Makine 3,71.9,4.5,2\n23,Makine 3,67.7,4.3,0\n24,Makine 3,71.3,4.2,1\n25,Makine 3,69.8,4.8,1\n26,Makine 3,70.3,5.7,2\n27,Makine 3,70.6,5.3,1\n28,Makine 3,68.5,4.5,3\n29,Makine 3,68.0,4.5,3\n30,Makine 3,71.0,4.8,2\n"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "irembalkuv-anomaly-panel",
+      "title": "Makine Anomali Paneli (Klasik eşik)",
+      "datasource": {
+        "type": "grafana-testdata-datasource",
+        "uid": "trlxrdZVk"
+      },
+      "gridPos": {
+        "h": 14,
+        "w": 12,
+        "x": 12,
+        "y": 0
+      },
+      "options": {
+        "method": "threshold",
+        "baselineSize": 15,
+        "sigma": 3,
+        "lambda": 0.2,
+        "consecutive": 2,
+        "primaryMetric": "temperature",
+        "showLimits": true,
+        "cardMinWidth": 200,
+        "developerName": "İrem Balkuv"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "grafana-testdata-datasource",
+            "uid": "trlxrdZVk"
+          },
+          "scenarioId": "csv_content",
+          "csvContent": "sample,machine,temperature,waiting,defects\n1,Makine 1,69.7,5.1,1\n2,Makine 1,69.6,4.3,1\n3,Makine 1,71.3,5.0,3\n4,Makine 1,70.3,5.0,2\n5,Makine 1,68.0,5.2,2\n6,Makine 1,70.6,4.0,0\n7,Makine 1,68.9,4.6,2\n8,Makine 1,69.9,5.1,1\n9,Makine 1,70.4,5.0,1\n10,Makine 1,72.1,5.1,3\n11,Makine 1,69.3,4.4,1\n12,Makine 1,69.9,5.1,2\n13,Makine 1,69.5,4.3,1\n14,Makine 1,71.5,4.4,2\n15,Makine 1,70.5,4.1,2\n16,Makine 1,71.6,3.8,1\n17,Makine 1,69.9,4.4,2\n18,Makine 1,73.9,4.1,2\n19,Makine 1,70.8,5.3,3\n20,Makine 1,70.4,4.9,0\n21,Makine 1,70.7,4.5,1\n22,Makine 1,68.5,4.3,1\n23,Makine 1,71.5,3.8,0\n24,Makine 1,70.3,5.5,2\n25,Makine 1,67.7,3.5,2\n26,Makine 1,69.1,4.2,2\n27,Makine 1,71.3,4.9,2\n28,Makine 1,70.5,5.6,2\n29,Makine 1,70.6,5.1,0\n30,Makine 1,71.5,5.3,2\n1,Makine 2,67.6,4.5,2\n2,Makine 2,67.8,4.7,3\n3,Makine 2,68.4,5.6,2\n4,Makine 2,69.8,5.0,2\n5,Makine 2,70.1,5.4,1\n6,Makine 2,69.5,5.3,2\n7,Makine 2,68.9,5.3,3\n8,Makine 2,69.5,4.1,1\n9,Makine 2,69.8,4.7,3\n10,Makine 2,68.8,5.4,0\n11,Makine 2,69.1,5.1,3\n12,Makine 2,71.0,5.0,2\n13,Makine 2,70.2,5.1,1\n14,Makine 2,70.3,5.1,2\n15,Makine 2,70.9,5.1,4\n16,Makine 2,70.4,4.6,1\n17,Makine 2,70.0,5.3,1\n18,Makine 2,70.5,5.7,0\n19,Makine 2,68.7,4.9,2\n20,Makine 2,70.3,4.6,2\n21,Makine 2,70.3,4.5,4\n22,Makine 2,70.4,4.5,1\n23,Makine 2,69.7,6.0,0\n24,Makine 2,69.4,7.0,2\n25,Makine 2,69.9,7.4,4\n26,Makine 2,71.8,6.5,4\n27,Makine 2,69.6,8.1,6\n28,Makine 2,66.8,8.8,4\n29,Makine 2,70.8,8.0,6\n30,Makine 2,71.4,9.1,7\n1,Makine 3,71.0,4.9,1\n2,Makine 3,71.8,5.3,1\n3,Makine 3,73.3,4.2,2\n4,Makine 3,69.7,4.9,2\n5,Makine 3,70.3,5.1,0\n6,Makine 3,68.2,5.1,1\n7,Makine 3,68.8,4.1,3\n8,Makine 3,70.9,5.5,1\n9,Makine 3,70.0,4.2,2\n10,Makine 3,71.9,4.4,3\n11,Makine 3,71.2,4.7,0\n12,Makine 3,71.7,4.8,1\n13,Makine 3,70.5,5.0,3\n14,Makine 3,68.8,5.4,3\n15,Makine 3,71.7,4.7,1\n16,Makine 3,71.2,4.9,2\n17,Makine 3,71.7,4.7,0\n18,Makine 3,69.5,3.9,2\n19,Makine 3,70.4,4.5,1\n20,Makine 3,74.2,4.8,3\n21,Makine 3,73.1,5.3,3\n22,Makine 3,71.9,4.5,2\n23,Makine 3,67.7,4.3,0\n24,Makine 3,71.3,4.2,1\n25,Makine 3,69.8,4.8,1\n26,Makine 3,70.3,5.7,2\n27,Makine 3,70.6,5.3,1\n28,Makine 3,68.5,4.5,3\n29,Makine 3,68.0,4.5,3\n30,Makine 3,71.0,4.8,2\n"
+        }
+      ]
+    }
+  ],
+  "refresh": "",
+  "schemaVersion": 39,
+  "tags": [],
+  "templating": {
+    "list": []
+  },
+  "time": {
+    "from": "now-6h",
+    "to": "now"
+  },
+  "timepicker": {},
+  "timezone": "",
+  "title": "Üretim Hattı - Anomali Tespiti",
+  "uid": "irem-anomaly",
+  "version": 1,
+  "weekStart": ""
+}

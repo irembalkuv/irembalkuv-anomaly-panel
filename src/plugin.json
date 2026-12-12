@@ -1,0 +1,32 @@
+{
+  "$schema": "https://raw.githubusercontent.com/grafana/grafana/main/docs/sources/developers/plugins/plugin.schema.json",
+  "type": "panel",
+  "name": "Makine Anomali Paneli",
+  "id": "irembalkuv-anomaly-panel",
+  "info": {
+    "keywords": [
+      "panel",
+      "anomaly",
+      "ewma",
+      "control chart",
+      "spc"
+    ],
+    "description": "Detects machine anomalies (temperature, waiting time, defects) with classic threshold and EWMA control charts. Developed by İrem Balkuv.",
+    "author": {
+      "name": "İrem Balkuv",
+      "url": "https://github.com/irembalkuv"
+    },
+    "logos": {
+      "small": "img/logo.svg",
+      "large": "img/logo.svg"
+    },
+    "links": [],
+    "screenshots": [],
+    "version": "%VERSION%",
+    "updated": "%TODAY%"
+  },
+  "dependencies": {
+    "grafanaDependency": ">=13.2.0",
+    "plugins": []
+  }
+}
